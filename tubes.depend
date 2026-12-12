@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1797078005 source:c:\users\dzaki\documents\tubesstuta\tubes\main.cpp
+	"mll.h"
+	<iostream>
+
+1797077972 c:\users\dzaki\documents\tubesstuta\tubes\mll.h
+	<string>
+
+1797077985 source:c:\users\dzaki\documents\tubesstuta\tubes\mll.cpp
+	"mll.h"
+	<iostream>
+
